@@ -4,12 +4,6 @@ Effective Date: December 3, 2026
 
 Page / Brand: ByteDraft
 
-Contact Email: [YOUR_CONTACT_EMAIL]
-
-Page / Website URL: [YOUR_PAGE_OR_WEBSITE_URL]
-
-Setup Note: Replace [YOUR_CONTACT_EMAIL] and [YOUR_PAGE_OR_WEBSITE_URL] with your real details and delete this blockquote before publishing.
-
 Table of Contents
 
 Overview & Data Controller
@@ -64,8 +58,6 @@ Under Meta's Page Insights Controller Addendum, ByteDraft and Meta Platforms act
 
 Meta Privacy Policy: https://www.facebook.com/privacy/policy/
 
-Meta Page Insights Controller Addendum: https://www.facebook.com/legal/terms/page_controller_addendum
-
 5. Data Sharing & Retention
 
 We do not sell, rent, or trade your personal information to third parties. Information is only shared with trusted service providers (such as Meta Platforms or web hosting providers) strictly as necessary to operate our Page and respond to your inquiries, or when required by law.
@@ -82,7 +74,6 @@ In compliance with Meta Platform requirements, you can remove or request the del
 
 Self-Service on Facebook: You can unlike/unfollow the ByteDraft Page, delete your comments, or remove your Messenger conversation history directly through your Facebook account settings.
 
-Direct Deletion Request: Email us at [YOUR_CONTACT_EMAIL] with the subject line "Data Deletion Request — ByteDraft" and include your Facebook profile name or link. We will verify and process your deletion request within 30 days.
 
 7. Policy Updates & Contact
 
@@ -92,8 +83,6 @@ If you have any questions about this Privacy Policy or how your data is handled,
 
 Brand / Page: ByteDraft
 
-Email: [YOUR_CONTACT_EMAIL]
 
-URL: [YOUR_PAGE_OR_WEBSITE_URL]
 
 © 2026 ByteDraft. All rights reserved.
