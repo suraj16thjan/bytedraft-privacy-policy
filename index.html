@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ByteDraft</title>
+  <meta name="description" content="Official Privacy Policy for the ByteDraft Facebook Creator Page and associated digital channels." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased transition-colors duration-200 dark:bg-slate-950 dark:text-slate-200">
+  <!-- Top Navigation / Header Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/85">
+    <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <!-- Brand Mark -->
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-sm font-bold text-white shadow-sm">
+          BD
+        </div>
+        <div>
+          <span class="block text-base font-semibold tracking-tight text-slate-900 dark:text-white">
+            ByteDraft
+          </span>
+          <span class="block text-xs text-slate-500 dark:text-slate-400">
+            Facebook Creator Page
+          </span>
+        </div>
+      </div>
+
+      <!-- Theme Toggle Button -->
+      <button
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+      >
+        <!-- Sun Icon (shown in dark mode) -->
+        <svg id="icon-sun" class="hidden h-4 w-4 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+        <!-- Moon Icon (shown in light mode) -->
+        <svg id="icon-moon" class="h-4 w-4 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+        </svg>
+        <span id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <!-- Setup Notice Banner (Remove before publishing if desired) -->
+    <div id="setup-banner" class="mb-8 rounded-2xl border border-amber-300/80 bg-amber-50 p-4 text-sm text-amber-900 shadow-sm dark:border-amber-500/30 dark:bg-amber-950/40 dark:text-amber-200">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex items-start gap-3">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <div>
+            <p class="font-semibold">Before Hosting This File</p>
+            <p class="mt-1 text-amber-800 dark:text-amber-300/90">
+              Replace the highlighted placeholders (<code class="rounded bg-amber-200/70 px-1.5 py-0.5 font-mono text-xs dark:bg-amber-900/60">[YOUR_CONTACT_EMAIL]</code> and <code class="rounded bg-amber-200/70 px-1.5 py-0.5 font-mono text-xs dark:bg-amber-900/60">[YOUR_PAGE_OR_WEBSITE_URL]</code>) with your real details, then delete this notice block.
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="document.getElementById('setup-banner').remove()"
+          aria-label="Dismiss setup banner"
+          class="rounded-lg p-1 text-amber-700 hover:bg-amber-200/60 dark:text-amber-300 dark:hover:bg-amber-900/50"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Document Card -->
+    <article class="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-10 dark:border-slate-800 dark:bg-slate-900">
+      <!-- Title & Metadata -->
+      <div class="border-b border-slate-200 pb-8 dark:border-slate-800">
+        <div class="inline-flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300">
+          Legal &amp; Compliance
+        </div>
+        <h1 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+          Privacy Policy
+        </h1>
+        <p class="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+          This Privacy Policy explains how <strong>ByteDraft</strong> (“we,” “our,” or “us”) collects, uses, and protects information when you interact with our Facebook Creator Page, Messenger channels, and linked content.
+        </p>
+        <div class="mt-5 flex flex-wrap items-center gap-4 text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span class="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
+            <svg class="h-3.5 w-3.5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Last Updated: December 3, 2026
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
+            Platform: Meta / Facebook Creator Page
+          </span>
+        </div>
+      </div>
+
+      <!-- Quick Table of Contents -->
+      <nav aria-label="Table of contents" class="my-8 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-5 dark:border-slate-800 dark:bg-slate-950/50">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          Contents
+        </h2>
+        <ol class="mt-3 grid grid-cols-1 gap-2 text-sm sm:grid-cols-2">
+          <li><a href="#data-controller" class="text-indigo-600 hover:underline dark:text-indigo-400">1. Data Controller Details</a></li>
+          <li><a href="#information-collected" class="text-indigo-600 hover:underline dark:text-indigo-400">2. Information We Collect</a></li>
+          <li><a href="#purpose-of-processing" class="text-indigo-600 hover:underline dark:text-indigo-400">3. Purpose &amp; Legal Basis</a></li>
+          <li><a href="#meta-joint-controller" class="text-indigo-600 hover:underline dark:text-indigo-400">4. Meta Platforms Joint Controller Notice</a></li>
+          <li><a href="#data-retention" class="text-indigo-600 hover:underline dark:text-indigo-400">5. Data Retention &amp; Security</a></li>
+          <li><a href="#user-rights-deletion" class="text-indigo-600 hover:underline dark:text-indigo-400">6. Your Rights &amp; Data Deletion</a></li>
+          <li><a href="#policy-updates" class="text-indigo-600 hover:underline dark:text-indigo-400">7. Policy Updates &amp; Contact</a></li>
+        </ol>
+      </nav>
+
+      <!-- Policy Sections -->
+      <div class="space-y-10 text-sm leading-relaxed text-slate-700 sm:text-base dark:text-slate-300">
+        <!-- Section 1 -->
+        <section id="data-controller" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            1. Data Controller Details
+          </h2>
+          <p class="mt-3">
+            The entity responsible for processing personal information in connection with the <strong>ByteDraft</strong> Facebook Creator Page is:
+          </p>
+          <div class="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-950/60">
+            <dl class="space-y-2.5 text-sm">
+              <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="w-40 shrink-0 font-semibold text-slate-900 dark:text-white">Creator / Brand:</dt>
+                <dd>ByteDraft</dd>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="w-40 shrink-0 font-semibold text-slate-900 dark:text-white">Contact Email:</dt>
+                <dd>
+                  <span class="rounded-md bg-amber-100 px-2 py-0.5 font-mono text-xs font-medium text-amber-900 ring-1 ring-inset ring-amber-300 dark:bg-amber-950 dark:text-amber-300 dark:ring-amber-700">
+                    [YOUR_CONTACT_EMAIL]
+                  </span>
+                </dd>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="w-40 shrink-0 font-semibold text-slate-900 dark:text-white">Page / Website URL:</dt>
+                <dd>
+                  <span class="rounded-md bg-amber-100 px-2 py-0.5 font-mono text-xs font-medium text-amber-900 ring-1 ring-inset ring-amber-300 dark:bg-amber-950 dark:text-amber-300 dark:ring-amber-700">
+                    [YOUR_PAGE_OR_WEBSITE_URL]
+                  </span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="information-collected" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            2. Information We Collect
+          </h2>
+          <p class="mt-3">
+            When you visit, follow, or engage with the ByteDraft Facebook Page, we may receive or process the following categories of information:
+          </p>
+          <ul class="mt-4 list-disc space-y-2.5 pl-5">
+            <li>
+              <strong class="text-slate-900 dark:text-white">Public Profile &amp; Engagement Data:</strong> Your public Facebook name, profile picture, reactions (likes), comments, shares, and tags when you interact with our posts, Reels, or live streams.
+            </li>
+            <li>
+              <strong class="text-slate-900 dark:text-white">Direct Messages (Messenger / Instagram Direct):</strong> Information you voluntarily send to us via Facebook Messenger, including message contents, attachments, and any contact details you choose to share for inquiries, feedback, or collaborations.
+            </li>
+            <li>
+              <strong class="text-slate-900 dark:text-white">Page Insights &amp; Aggregated Analytics:</strong> Anonymized, aggregated demographic and engagement statistics provided by Meta (such as reach, video views, follower growth, age ranges, and country/city breakdowns). We cannot identify individual users from Page Insights alone.
+            </li>
+            <li>
+              <strong class="text-slate-900 dark:text-white">External Links &amp; Optional Tracking Tools:</strong> If you click external links shared on our Page (such as newsletters, creator stores, or portfolio sites), those destinations may collect standard technical data (such as IP address, browser type, or Meta Pixel conversion events) governed by their respective privacy notices.
+            </li>
+          </ul>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="purpose-of-processing" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            3. Purpose &amp; Legal Basis for Processing
+          </h2>
+          <p class="mt-3">
+            We process your information strictly for legitimate creator and community management purposes, including:
+          </p>
+          <ul class="mt-4 list-disc space-y-2.5 pl-5">
+            <li>Responding to your comments, questions, and direct messages.</li>
+            <li>Moderating community discussions to prevent spam, abuse, or policy violations.</li>
+            <li>Understanding content performance and audience interests through aggregated Page Insights to improve future posts and videos.</li>
+            <li>Managing giveaways, collaborations, or subscriber requests when you explicitly opt in.</li>
+          </ul>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="meta-joint-controller" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            4. Meta Platforms Joint Controller Notice
+          </h2>
+          <p class="mt-3">
+            Our Page is hosted on Facebook, a service operated by <strong>Meta Platforms, Inc.</strong> (or Meta Platforms Ireland Limited for users in the European Economic Area and the UK).
+          </p>
+          <p class="mt-3">
+            With respect to <strong>Facebook Page Insights</strong>, ByteDraft and Meta Platforms act as <strong>Joint Controllers</strong> under applicable data protection laws (including Article 26 of the GDPR). Meta assumes primary responsibility for fulfilling data subject obligations regarding Insights data and ensuring the security of the platform infrastructure.
+          </p>
+          <div class="mt-4 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 text-sm dark:border-indigo-900/50 dark:bg-indigo-950/30">
+            <p class="font-medium text-slate-900 dark:text-white">Official Meta Legal Resources:</p>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5 text-slate-700 dark:text-slate-300">
+              <li>
+                <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">
+                  Meta Privacy Policy
+                </a> — Explains how Meta collects, uses, and shares data across Facebook products.
+              </li>
+              <li>
+                <a href="https://www.facebook.com/legal/terms/page_controller_addendum" target="_blank" rel="noopener noreferrer" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">
+                  Meta Page Insights Controller Addendum
+                </a> — Details the respective responsibilities of Meta and Page administrators.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section id="data-retention" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            5. Data Retention &amp; Security
+          </h2>
+          <p class="mt-3">
+            We do not sell, rent, or trade your personal data to third parties. Comments and messages remain on the Facebook platform in accordance with Meta’s retention schedules unless deleted by you or removed by us during routine moderation.
+          </p>
+          <p class="mt-3">
+            If you share personal details (such as an email address for a business inquiry) via Messenger, we retain that information only for as long as necessary to fulfill your request or comply with legal obligations, protected by two-factor authentication and restricted account access.
+          </p>
+        </section>
+
+        <!-- Section 6 -->
+        <section id="user-rights-deletion" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            6. Your Rights &amp; Data Deletion Instructions
+          </h2>
+          <p class="mt-3">
+            Depending on your location, you have the right to request access to, correction of, or deletion of your personal data, as well as the right to object to or restrict certain processing activities.
+          </p>
+          <div class="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-950/60">
+            <h3 class="text-base font-semibold text-slate-900 dark:text-white">
+              How to Request Data Deletion
+            </h3>
+            <p class="mt-2 text-sm">
+              In compliance with Meta Platform requirements, you can remove or request the deletion of your data associated with ByteDraft at any time using either of the following methods:
+            </p>
+            <ol class="mt-3 list-decimal space-y-2 pl-5 text-sm">
+              <li>
+                <strong>Self-Service on Facebook:</strong> You can directly unlike/unfollow the ByteDraft Page, delete your comments, or remove your Messenger conversation history through your Facebook account settings.
+              </li>
+              <li>
+                <strong>Direct Deletion Request:</strong> Email us at
+                <span class="rounded bg-amber-100 px-1.5 py-0.5 font-mono text-xs font-medium text-amber-900 dark:bg-amber-950 dark:text-amber-300">[YOUR_CONTACT_EMAIL]</span>
+                with the subject line <em>“Data Deletion Request — ByteDraft”</em> and include your Facebook profile name or link. We will verify and process your deletion request within <strong>30 days</strong>.
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- Section 7 -->
+        <section id="policy-updates" class="scroll-mt-24">
+          <h2 class="text-xl font-semibold text-slate-900 dark:text-white">
+            7. Policy Updates &amp; Contact
+          </h2>
+          <p class="mt-3">
+            We may update this Privacy Policy from time to time to reflect changes in our content operations, platform features, or legal requirements. Any updates will be posted on this page with a revised “Last Updated” date.
+          </p>
+          <p class="mt-3">
+            If you have any questions about this Privacy Policy or how your data is handled, please contact us at
+            <span class="rounded bg-amber-100 px-1.5 py-0.5 font-mono text-xs font-medium text-amber-900 dark:bg-amber-950 dark:text-amber-300">[YOUR_CONTACT_EMAIL]</span>
+            or message us directly on the ByteDraft Facebook Page.
+          </p>
+        </section>
+      </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="mt-8 flex flex-col items-center justify-between gap-3 text-center text-xs text-slate-500 sm:flex-row sm:text-left dark:text-slate-400">
+      <p>&copy; <span id="current-year">2026</span> ByteDraft. All rights reserved.</p>
+      <p>Effective Date: December 3, 2026</p>
+    </footer>
+  </main>
+
+  <!-- Theme & Year Script -->
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const toggleBtn = document.getElementById('theme-toggle');
+      const iconSun = document.getElementById('icon-sun');
+      const iconMoon = document.getElementById('icon-moon');
+      const themeLabel = document.getElementById('theme-label');
+
+      function applyTheme(isDark) {
+        if (isDark) {
+          htmlEl.classList.add('dark');
+          iconSun.classList.remove('hidden');
+          iconMoon.classList.add('hidden');
+          themeLabel.textContent = 'Light';
+        } else {
+          htmlEl.classList.remove('dark');
+          iconSun.classList.add('hidden');
+          iconMoon.classList.remove('hidden');
+          themeLabel.textContent = 'Dark';
+        }
+      }
+
+      // Check saved preference or OS preference
+      const savedTheme = localStorage.getItem('bytedraft-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+      toggleBtn.addEventListener('click', function () {
+        const isCurrentlyDark = htmlEl.classList.contains('dark');
+        const nextDark = !isCurrentlyDark;
+        applyTheme(nextDark);
+        localStorage.setItem('bytedraft-theme', nextDark ? 'dark' : 'light');
+      });
+
+      // Keep copyright year current
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+    })();
+  </script>
+</body>
+</html>
